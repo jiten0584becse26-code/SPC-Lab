@@ -1,0 +1,31 @@
+AIM
+---
+Declare variables of different types (int, float, char) and constants. Assign values and print them. Experiment with naming conventions and scope.
+
+CONCEPTS USED / DETAILS
+-----------------------
+Primitive data types (int, float, char), constants using const keyword and #define preprocessor directive, variable naming rules, block scope, and variable shadowing inside nested blocks ({ }).
+
+SOURCE FILE
+-----------
+Practical_5.c
+
+HOW TO COMPILE AND RUN
+----------------------
+gcc Practical_5.c -o practical_5
+./practical_5
+
+SAMPLE INPUT / OUTPUT
+---------------------
+Output:
+10
+5.5
+A
+20
+3.14
+Inner a = 99
+Outer a = 10
+
+CONCLUSION
+----------
+Variables of type int, float and char were declared, and constants were created using const and #define. Values were assigned and printed using the correct format specifiers. Proper naming conventions were followed for all the variables. The scope experiment showed that a variable declared inside a block hides the outer variable of the same name.

@@ -1,0 +1,40 @@
+AIM
+---
+Write a program to evaluate each of the following equations:
+(i) V = u + at
+(ii) S = ut + 1/2 at^2
+(iii) T = 2*a + sqrt(b) + 9c
+(iv) H = sqrt(b^2 + p^2)
+
+CONCEPTS USED / DETAILS
+-----------------------
+Math library header (<math.h>), sqrt() function, double-precision floating-point variables (double), %lf format specifier, operator precedence in algebraic expressions, and linking the math library (-lm) when compiling with GCC on Linux.
+
+SOURCE FILE
+-----------
+Practical_9.c
+
+HOW TO COMPILE AND RUN
+----------------------
+gcc Practical_9.c -o practical_9 -lm
+./practical_9
+
+SAMPLE INPUT / OUTPUT
+---------------------
+Input:
+2
+3
+4
+5
+6
+7
+
+Output:
+V = 14.00
+S = 32.00
+T = 62.24
+H = 8.60
+
+CONCLUSION
+----------
+The program evaluates the given equations of velocity, distance, the expression T and the hypotenuse. The sqrt() function of the math.h header file was used for finding square roots. Double data type was used so that the results are accurate. The use of mathematical formulas and expressions in a C program was understood.

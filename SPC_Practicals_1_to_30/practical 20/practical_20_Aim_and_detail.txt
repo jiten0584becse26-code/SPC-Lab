@@ -1,0 +1,32 @@
+AIM
+---
+Write user-defined functions for (a) calculating factorial, (b) checking prime number, and (c) swapping two numbers.
+
+CONCEPTS USED / DETAILS
+-----------------------
+User-defined functions with different return types (long long, int, void), call by value (factorial and prime check), call by reference using pointers (int *x, int *y) and dereferencing operator (*) for swapping variables in-place.
+
+SOURCE FILE
+-----------
+Practical_20.c
+
+HOW TO COMPILE AND RUN
+----------------------
+gcc Practical_20.c -o practical_20
+./practical_20
+
+SAMPLE INPUT / OUTPUT
+---------------------
+Input:
+5
+10
+20
+
+Output:
+Factorial = 120
+Prime
+After swap: 20 10
+
+CONCLUSION
+----------
+User-defined functions were created for finding the factorial, checking a prime number and swapping two numbers. The swap function used pointers, so the values of the original variables were changed. The factorial was stored in a long long variable to avoid overflow. The concepts of functions and call by reference were understood.

@@ -1,0 +1,28 @@
+AIM
+---
+Implement a program to generate the Fibonacci series.
+
+CONCEPTS USED / DETAILS
+-----------------------
+for loop iteration, iterative sequence generation, state variable swapping (a, b, c) to compute each term as the sum of the two preceding terms, and formatted series output.
+
+SOURCE FILE
+-----------
+Practical_14.c
+
+HOW TO COMPILE AND RUN
+----------------------
+gcc Practical_14.c -o practical_14
+./practical_14
+
+SAMPLE INPUT / OUTPUT
+---------------------
+Input:
+23
+
+Output:
+0 1 1 2 3 5 8 13 21 34 55 89 144 233 377 610 987 1597 2584 4181 6765 10946 17711
+
+CONCLUSION
+----------
+The program generates the Fibonacci series up to the number of terms entered by the user. Each new term was obtained by adding the previous two terms using a for loop. The values of the variables were updated in every iteration of the loop. The logic of series generation using loops was understood.

@@ -1,0 +1,31 @@
+AIM
+---
+Write a program using ternary operator to find the maximum of three numbers. Perform type casting between int, float, and char types.
+
+CONCEPTS USED / DETAILS
+-----------------------
+Nested ternary (conditional) operator (? :), explicit type casting ((int), (float), (char)), truncation of decimal values during float-to-int conversion, ASCII value conversion between char and int, and floating-point division.
+
+SOURCE FILE
+-----------
+Practical_8.c
+
+HOW TO COMPILE AND RUN
+----------------------
+gcc Practical_8.c -o practical_8
+./practical_8
+
+SAMPLE INPUT / OUTPUT
+---------------------
+Input:
+2
+3
+4
+
+Output:
+Max = 4
+5 65 0.67 B
+
+CONCLUSION
+----------
+The ternary operator was used to find the maximum of three numbers in a single statement. Type casting was performed between int, float and char data types. It was observed that casting a float to int removes the decimal part of the value. This showed how explicit conversion helps in getting the correct result.

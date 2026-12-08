@@ -1,0 +1,33 @@
+AIM
+---
+Create a program to Multiply Two Matrices Using Multi-Dimensional Arrays.
+
+CONCEPTS USED / DETAILS
+-----------------------
+Two-dimensional arrays, matrix dimension compatibility validation (c1 == r2), and triple nested for loops (i, j, k) to compute dot products of rows and columns.
+
+SOURCE FILE
+-----------
+Practical_24.c
+
+HOW TO COMPILE AND RUN
+----------------------
+gcc Practical_24.c -o practical_24
+./practical_24
+
+SAMPLE INPUT / OUTPUT
+---------------------
+Input:
+2 2 2 2
+3 4
+5 6
+7 8
+1 2
+
+Output:
+25 32 
+41 52 
+
+CONCLUSION
+----------
+The program multiplies two matrices using two-dimensional arrays and three nested loops. It first checks that the number of columns of the first matrix is equal to the number of rows of the second matrix. The product was calculated by adding the multiplied elements of a row and a column. The rules of matrix multiplication were understood.

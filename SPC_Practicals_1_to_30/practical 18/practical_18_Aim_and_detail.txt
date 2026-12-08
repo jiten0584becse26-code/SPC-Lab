@@ -1,0 +1,31 @@
+AIM
+---
+Write programs for: (a) printing first 10 Fibonacci numbers, (b) sum of even numbers till N, (c) use break/continue/goto in a loop.
+
+CONCEPTS USED / DETAILS
+-----------------------
+for loops with custom step increments (i += 2), Fibonacci generation, jump statements (continue to skip an iteration, goto with a label to exit a loop unconditionally).
+
+SOURCE FILE
+-----------
+Practical_18.c
+
+HOW TO COMPILE AND RUN
+----------------------
+gcc Practical_18.c -o practical_18
+./practical_18
+
+SAMPLE INPUT / OUTPUT
+---------------------
+Input:
+10
+
+Output:
+0 1 1 2 3 5 8 13 21 34 
+Sum of even = 30
+1 2 4 5 6 7 
+Done
+
+CONCLUSION
+----------
+The first ten Fibonacci numbers and the sum of the even numbers up to N were calculated using loops. The continue statement was used to skip a value and the goto statement was used to jump out of the loop. It was observed that break, continue and goto change the normal flow of a loop. The use of jump statements was understood.

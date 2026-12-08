@@ -1,0 +1,33 @@
+AIM
+---
+Implement a structure for student details. Store multiple students in an array and display their information.
+
+CONCEPTS USED / DETAILS
+-----------------------
+User-defined data types using struct keyword, heterogeneous structure members (int, char[], float), array of structures (struct S s[50]), and member access via the dot operator (.).
+
+SOURCE FILE
+-----------
+Practical_26.c
+
+HOW TO COMPILE AND RUN
+----------------------
+gcc Practical_26.c -o practical_26
+./practical_26
+
+SAMPLE INPUT / OUTPUT
+---------------------
+Input:
+3
+101 Rahul 85.5
+102 Aman 90.75
+103 Karan 78.90
+
+Output:
+101 Rahul 85.50
+102 Aman 90.75
+103 Karan 78.90
+
+CONCLUSION
+----------
+A structure was created to store the roll number, name and marks of a student. An array of structures was used to store the details of many students. The members were accessed with the dot operator and the information was displayed using a loop. The use of structures to group different data types was understood.

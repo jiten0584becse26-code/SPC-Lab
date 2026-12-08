@@ -1,0 +1,34 @@
+AIM
+---
+Implement a program to perform arithmetic, relational, logical, assignment, increment/decrement, and bitwise operations. Display results clearly.
+
+CONCEPTS USED / DETAILS
+-----------------------
+Arithmetic operators (+, -, *, /, %), relational operators (==, !=, >, <, >=, <=), logical operators (&&, ||, !), compound assignment operators (+=, -=, *=, /=, %=), pre/post increment and decrement operators (++, --), and bitwise operators (&, |, ^, ~, <<, >>).
+
+SOURCE FILE
+-----------
+Practical_7.c
+
+HOW TO COMPILE AND RUN
+----------------------
+gcc Practical_7.c -o practical_7
+./practical_7
+
+SAMPLE INPUT / OUTPUT
+---------------------
+Output:
+Arithmetic: 17 7 60 2 2
+Relational: 0 1 1 0 1 0
+Logical: 1 1 0
++= 17
+-= 12
+*= 60
+/= 12
+%= 2
+Inc/Dec: 4 5 4 5
+Bitwise: 4 13 9 -13 24 6
+
+CONCLUSION
+----------
+Arithmetic, relational, logical, assignment, increment/decrement and bitwise operators were implemented in a single program. The result of every operation was displayed clearly on the screen. It was observed that relational and logical operators return 1 for true and 0 for false. The working of each type of operator in C was understood.

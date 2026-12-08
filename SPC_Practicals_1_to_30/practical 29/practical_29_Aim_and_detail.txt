@@ -1,0 +1,36 @@
+AIM
+---
+Implement in C to store the information of five employees using both concepts i.e. array of structure and array within structure.
+
+CONCEPTS USED / DETAILS
+-----------------------
+Array of structures (struct E e[5]), arrays embedded within a structure (char n[30], float p[3]), nested indexing (e[i].p[j]), and nested for loops for input and formatted display.
+
+SOURCE FILE
+-----------
+Practical_29.c
+
+HOW TO COMPILE AND RUN
+----------------------
+gcc Practical_29.c -o practical_29
+./practical_29
+
+SAMPLE INPUT / OUTPUT
+---------------------
+Input:
+101 Aman 78.6 89.5 90.57
+102 Karan 88 67.5 94.75
+103 Mohit 56 78 55.75
+104 Ram 99 100 96.5
+105 Sham 98 78.5 89.90
+
+Output:
+101 Aman 78.60 89.50 90.57
+102 Karan 88.00 67.50 94.75
+103 Mohit 56.00 78.00 55.75
+104 Ram 99.00 100.00 96.50
+105 Sham 98.00 78.50 89.90
+
+CONCLUSION
+----------
+The information of five employees was stored using an array of structures. An array was also used inside the structure to store more than one value for each employee. The data was read and displayed using loops and the members were accessed with the dot operator. The nesting of arrays and structures was understood.

@@ -1,0 +1,28 @@
+AIM
+---
+Create a program to check a number is Armstrong or not using for loop.
+
+CONCEPTS USED / DETAILS
+-----------------------
+for loops and nested loops, digit extraction using modulus (%) and integer division (/), counting digits, integer exponentiation via repeated multiplication, and conditional comparison.
+
+SOURCE FILE
+-----------
+Practical_12.c
+
+HOW TO COMPILE AND RUN
+----------------------
+gcc Practical_12.c -o practical_12
+./practical_12
+
+SAMPLE INPUT / OUTPUT
+---------------------
+Input:
+2
+
+Output:
+Armstrong
+
+CONCLUSION
+----------
+The program checks whether a number is an Armstrong number using a for loop. The digits of the number were counted first and each digit was raised to that power and added. The sum was then compared with the original number to give the result. The use of nested loops and digit extraction was understood.

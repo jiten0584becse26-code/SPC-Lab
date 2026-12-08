@@ -1,0 +1,29 @@
+AIM
+---
+Practice while an array of integers is given, find all duplicates in the array.
+
+CONCEPTS USED / DETAILS
+-----------------------
+1D integer arrays, nested loops for pairwise element comparison, backward scan flag (f) to prevent printing duplicate elements more than once, continue and break flow control.
+
+SOURCE FILE
+-----------
+Practical_23.c
+
+HOW TO COMPILE AND RUN
+----------------------
+gcc Practical_23.c -o practical_23
+./practical_23
+
+SAMPLE INPUT / OUTPUT
+---------------------
+Input:
+8
+1 2 3 2 4 5 1 6
+
+Output:
+1 2 
+
+CONCLUSION
+----------
+The program finds the duplicate elements of an array of integers using nested loops. Each element is compared with the elements after it, and an already checked value is skipped so that it is printed only once. The array elements were read and processed using loops. The searching of elements in an array was understood.

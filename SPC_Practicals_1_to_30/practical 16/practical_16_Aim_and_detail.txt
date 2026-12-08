@@ -1,0 +1,37 @@
+AIM
+---
+Write a program to print the following patterns: a) Left-aligned right triangle of stars, and b) Right-aligned right triangle of stars.
+
+CONCEPTS USED / DETAILS
+-----------------------
+Nested for loops, row-column control logic, printing leading spaces (6 - i) for right-alignment, and newline formatting after each row.
+
+SOURCE FILE
+-----------
+Practical_16.c
+
+HOW TO COMPILE AND RUN
+----------------------
+gcc Practical_16.c -o practical_16
+./practical_16
+
+SAMPLE INPUT / OUTPUT
+---------------------
+Output:
+* 
+* * 
+* * * 
+* * * * 
+* * * * * 
+* * * * * * 
+
+          * 
+        * * 
+      * * * 
+    * * * * 
+  * * * * * 
+* * * * * * 
+
+CONCLUSION
+----------
+Two star patterns were printed using nested for loops. The outer loop controls the number of rows and the inner loop controls the number of stars in each row. Extra loops for printing spaces were used to align the second pattern to the right side. The working of nested loops in pattern printing was understood.

@@ -1,0 +1,34 @@
+AIM
+---
+Write a program to demonstrate different data types and type modifiers. Print sizes using sizeof() and perform sample arithmetic operations.
+
+CONCEPTS USED / DETAILS
+-----------------------
+Basic data types (char, int, float, double), type modifiers (short, long, long long, unsigned), sizeof() compile-time operator, %lu format specifier, and basic integer arithmetic operators (+, -, *, /, %).
+
+SOURCE FILE
+-----------
+Practical_6.c
+
+HOW TO COMPILE AND RUN
+----------------------
+gcc Practical_6.c -o practical_6
+./practical_6
+
+SAMPLE INPUT / OUTPUT
+---------------------
+Output:
+char: 1
+short: 2
+int: 4
+long: 8
+long long: 8
+unsigned int: 4
+float: 4
+double: 8
+long double: 16
+13 7 30 3 1
+
+CONCLUSION
+----------
+The sizes of the different data types and type modifiers were found using the sizeof() operator. It was observed that the memory used by each data type depends on the compiler and the system. Sample arithmetic operations were also performed on integer values. This helps in choosing the most suitable data type for a given problem.

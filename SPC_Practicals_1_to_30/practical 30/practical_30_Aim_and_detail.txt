@@ -1,0 +1,52 @@
+AIM
+---
+Write a menu driven program to show the use of in-built string functions like strlen, strcat, strcpy, strcmp, strrev etc.
+
+CONCEPTS USED / DETAILS
+-----------------------
+String handling header (<string.h>), standard library string functions (strlen(), strcat(), strcpy(), strcmp()), in-place character array reversal loop (portable strrev equivalent), and menu-driven switch-case control.
+
+SOURCE FILE
+-----------
+Practical_30.c
+
+HOW TO COMPILE AND RUN
+----------------------
+gcc Practical_30.c -o practical_30
+./practical_30
+
+SAMPLE INPUT / OUTPUT
+---------------------
+Input (Choice 1):
+1
+Hello
+Output:
+5
+
+Input (Choice 2):
+2
+Hello World
+Output:
+HelloWorld
+
+Input (Choice 3):
+3
+Hello
+Output:
+Hello
+
+Input (Choice 4):
+4
+Apple Apple
+Output:
+0
+
+Input (Choice 5):
+5
+Hello
+Output:
+olleH
+
+CONCLUSION
+----------
+A menu driven program was written using a switch-case statement. The string functions strlen, strcat, strcpy and strcmp were used, and a loop was used for reversing the string. The user can select any one operation from the menu. The use of the in-built string functions of the string.h header file was understood.

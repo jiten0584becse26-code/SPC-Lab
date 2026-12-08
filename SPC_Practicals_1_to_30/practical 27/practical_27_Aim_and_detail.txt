@@ -1,0 +1,31 @@
+AIM
+---
+Create a program to add two distances in inch & feet using the concept of structures.
+
+CONCEPTS USED / DETAILS
+-----------------------
+C structures (struct D), structure variables (a, b, c), accessing structure members with the dot operator (.), arithmetic addition on structure fields, and unit carry-over logic (12 inches = 1 foot).
+
+SOURCE FILE
+-----------
+Practical_27.c
+
+HOW TO COMPILE AND RUN
+----------------------
+gcc Practical_27.c -o practical_27
+./practical_27
+
+SAMPLE INPUT / OUTPUT
+---------------------
+Input:
+5
+8.5
+6
+7.8
+
+Output:
+12 feet 4.30 inches
+
+CONCLUSION
+----------
+A structure was created to store a distance in feet and inches. Two distances were added by adding their feet and inches separately. If the inches become 12 or more, they are converted into one foot. The use of structure variables and the dot operator in calculations was understood.

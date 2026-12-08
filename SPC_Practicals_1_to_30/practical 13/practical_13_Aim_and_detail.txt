@@ -1,0 +1,29 @@
+AIM
+---
+Write a program to count the digits in a number and then print the reverse of the number also.
+
+CONCEPTS USED / DETAILS
+-----------------------
+while loop, modulus operator (%) to extract the last digit, integer division (/) to remove the last digit, positional number reconstruction (r = r * 10 + digit), and edge-case handling for input 0.
+
+SOURCE FILE
+-----------
+Practical_13.c
+
+HOW TO COMPILE AND RUN
+----------------------
+gcc Practical_13.c -o practical_13
+./practical_13
+
+SAMPLE INPUT / OUTPUT
+---------------------
+Input:
+234
+
+Output:
+Digits: 3
+Reverse: 432
+
+CONCLUSION
+----------
+The program counts the digits of a number and prints its reverse using a while loop. The remainder and division by 10 were used to separate the digits one by one. The special case of zero was also handled correctly. The use of the % and / operators for digit manipulation was understood.

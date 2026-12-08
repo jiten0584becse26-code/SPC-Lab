@@ -1,0 +1,29 @@
+AIM
+---
+Create a program that calculates grades based on marks using if-else and else-if ladder. Implement a switch-case for displaying grade remarks.
+
+CONCEPTS USED / DETAILS
+-----------------------
+Conditional branching using if, else-if ladder, and else statements, relational comparisons, multi-way branching using switch-case statement, break statement to prevent fall-through, and default case handling.
+
+SOURCE FILE
+-----------
+Practical_10.c
+
+HOW TO COMPILE AND RUN
+----------------------
+gcc Practical_10.c -o practical_10
+./practical_10
+
+SAMPLE INPUT / OUTPUT
+---------------------
+Input:
+2
+
+Output:
+Grade: F
+Fail
+
+CONCLUSION
+----------
+The grade of a student was calculated from the marks using an if-else ladder. A switch-case statement was then used to display the remark for each grade. It was observed that the conditions of an else-if ladder are checked from top to bottom. This helped in understanding decision-making statements in C.

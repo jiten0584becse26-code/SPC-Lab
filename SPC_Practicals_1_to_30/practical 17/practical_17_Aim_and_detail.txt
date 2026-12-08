@@ -1,0 +1,30 @@
+AIM
+---
+Write the program to print the 6x6 multiplication table number pattern.
+
+CONCEPTS USED / DETAILS
+-----------------------
+Nested for loops (outer loop for rows i = 1..6, inner loop for columns j = 1..6), computing cell value as i * j, and row-wise newline formatting.
+
+SOURCE FILE
+-----------
+Practical_17.c
+
+HOW TO COMPILE AND RUN
+----------------------
+gcc Practical_17.c -o practical_17
+./practical_17
+
+SAMPLE INPUT / OUTPUT
+---------------------
+Output:
+1 2 3 4 5 6 
+2 4 6 8 10 12 
+3 6 9 12 15 18 
+4 8 12 16 20 24 
+5 10 15 20 25 30 
+6 12 18 24 30 36 
+
+CONCLUSION
+----------
+The given number pattern was printed using nested for loops. Each value was obtained by multiplying the row number with the column number, which forms the multiplication table pattern. The outer loop was used for rows and the inner loop for columns. The use of nested loops to print patterns of numbers was understood.

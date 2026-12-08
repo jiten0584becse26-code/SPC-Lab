@@ -1,0 +1,35 @@
+AIM
+---
+Write a C program to take user input of name, age, and marks in three subjects. Print the details in a formatted way.
+
+CONCEPTS USED / DETAILS
+-----------------------
+Standard input/output functions (scanf(), printf()), character arrays (strings) for storing name, integer variables for age and marks, address-of operator (&), and format specifiers (%s, %d).
+
+SOURCE FILE
+-----------
+Practical_4.c
+
+HOW TO COMPILE AND RUN
+----------------------
+gcc Practical_4.c -o practical_4
+./practical_4
+
+SAMPLE INPUT / OUTPUT
+---------------------
+Input:
+2
+3
+4
+5
+5
+
+Output:
+Name: 2
+Age: 3
+Marks: 4 5 5
+Total: 14
+
+CONCLUSION
+----------
+The program takes the name, age and marks of three subjects as input using a single scanf() statement. The details were printed in a neat format using printf() with the correct format specifiers %s and %d. The total of the three marks was also calculated and displayed. Formatted input and output in C were understood.

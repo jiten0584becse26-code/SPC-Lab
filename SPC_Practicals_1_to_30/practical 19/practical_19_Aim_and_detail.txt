@@ -1,0 +1,29 @@
+AIM
+---
+Write a program to Display Prime Numbers Between Intervals Using Function.
+
+CONCEPTS USED / DETAILS
+-----------------------
+User-defined functions (int p(int n)), modular programming, return values as boolean flags (1 and 0), trial division optimization up to sqrt(n) (i * i <= n), and range iteration.
+
+SOURCE FILE
+-----------
+Practical_19.c
+
+HOW TO COMPILE AND RUN
+----------------------
+gcc Practical_19.c -o practical_19
+./practical_19
+
+SAMPLE INPUT / OUTPUT
+---------------------
+Input:
+1
+20
+
+Output:
+2 3 5 7 11 13 17 19 
+
+CONCLUSION
+----------
+A user-defined function was created to check whether a number is prime or not. The function was called for every number of the given interval and the prime numbers were displayed. Checking the divisors only up to the square root makes the program faster. The use of functions to make the code modular was understood.

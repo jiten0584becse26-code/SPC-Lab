@@ -1,0 +1,29 @@
+AIM
+---
+Experiment with auto, static, register, and extern variables.
+
+CONCEPTS USED / DETAILS
+-----------------------
+C storage classes (auto, static, register, extern), variable lifetime vs. scope, persistence of static local variables across multiple function calls, global linkage using extern, and CPU register allocation hint using register.
+
+SOURCE FILE
+-----------
+Practical_21.c
+
+HOW TO COMPILE AND RUN
+----------------------
+gcc Practical_21.c -o practical_21
+./practical_21
+
+SAMPLE INPUT / OUTPUT
+---------------------
+Output:
+extern g = 100
+register r = 5
+static = 1, auto = 1
+static = 2, auto = 1
+static = 3, auto = 1
+
+CONCLUSION
+----------
+The auto, static, register and extern storage classes were implemented in one program. It was observed that a static variable keeps its value between function calls, while an auto variable is created again every time. The extern variable was accessed as a global variable and the register variable was used for fast access. The scope and lifetime of variables were understood.

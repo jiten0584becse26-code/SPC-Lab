@@ -1,0 +1,32 @@
+AIM
+---
+Write the following programs using switch case statement:
+(i) To check that an input alphabet is vowel or consonant
+(ii) To check whether a number is positive, negative or zero
+
+CONCEPTS USED / DETAILS
+-----------------------
+switch-case statement, fall-through grouping of multiple case labels (uppercase and lowercase vowels), ternary expression inside switch condition to map sign to discrete integer cases (1, -1, 0), break, and default statements.
+
+SOURCE FILE
+-----------
+Practical_15.c
+
+HOW TO COMPILE AND RUN
+----------------------
+gcc Practical_15.c -o practical_15
+./practical_15
+
+SAMPLE INPUT / OUTPUT
+---------------------
+Input:
+b
+23
+
+Output:
+Consonant
+Positive
+
+CONCLUSION
+----------
+A switch-case statement was used to check whether an alphabet is a vowel or consonant. Another switch-case was used to find whether a number is positive, negative or zero. Multiple case labels were grouped together for the vowels in capital and small letters. The use of switch-case as a replacement of long if-else statements was understood.

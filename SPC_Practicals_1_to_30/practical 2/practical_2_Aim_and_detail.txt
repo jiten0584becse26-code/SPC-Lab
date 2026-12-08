@@ -1,0 +1,25 @@
+AIM
+---
+Write a simple C program to print "Hello, C!" on the screen. Include comments, experiment with main() function and basic syntax. Compile and run the program.
+
+CONCEPTS USED / DETAILS
+-----------------------
+Basic C syntax, #include <stdio.h> preprocessor directive, main() entry point function, single-line comments (//), multi-line comments (/* */), printf() output function, semicolons, curly braces, and return statement.
+
+SOURCE FILE
+-----------
+Practical_2.c
+
+HOW TO COMPILE AND RUN
+----------------------
+gcc Practical_2.c -o practical_2
+./practical_2
+
+SAMPLE INPUT / OUTPUT
+---------------------
+Output:
+Hello, C!
+
+CONCLUSION
+----------
+The program to print Hello, C! was written, compiled and executed without any error. Single-line and multi-line comments were used, and it was observed that the compiler ignores them. The main() function was understood as the starting point of program execution. Basic C syntax such as semicolons, braces and printf() was practised.

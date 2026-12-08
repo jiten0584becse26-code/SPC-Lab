@@ -1,0 +1,27 @@
+AIM
+---
+Write a program using macros and preprocessor directives. Use #define to create constants and include stdio.h. Demonstrate the effect of comments in your code.
+
+CONCEPTS USED / DETAILS
+-----------------------
+Preprocessor directives (#include, #define), symbolic constants (PI, MAX), parameterized function-like macros (SQ(x)), macro substitution before compilation, format specifiers (%.5f, %d, %.2f), and single-line comments.
+
+SOURCE FILE
+-----------
+Practical_3.c
+
+HOW TO COMPILE AND RUN
+----------------------
+gcc Practical_3.c -o practical_3
+./practical_3
+
+SAMPLE INPUT / OUTPUT
+---------------------
+Output:
+PI = 3.14159
+MAX = 100
+Area = 78.54
+
+CONCLUSION
+----------
+Constants and a macro with an argument were created using the #define directive. It was observed that the preprocessor replaces every macro name with its value before the compilation begins. The program also showed that comments have no effect on the output. Macros make the code easier to read, reuse and modify.

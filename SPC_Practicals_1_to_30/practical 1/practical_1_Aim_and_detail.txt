@@ -1,0 +1,26 @@
+AIM
+---
+Install C compiler (GCC/Code::Blocks), set up IDE, compile and run the first "Hello, World!" program.
+
+CONCEPTS USED / DETAILS
+-----------------------
+Compiler installation, IDE setup, program structure, #include preprocessor directive, main() function, compilation flow (preprocess -> compile -> link -> execute).
+Steps: download Code::Blocks with MinGW from codeblocks.org, install with default settings, set GNU GCC Compiler as default (Settings -> Compiler), create a Console Application project (language C), write the code in main.c and press Run.
+
+SOURCE FILE
+-----------
+Practical_1.c
+
+HOW TO COMPILE AND RUN
+----------------------
+gcc Practical_1.c -o practical_1
+./practical_1
+
+SAMPLE INPUT / OUTPUT
+---------------------
+Output:
+Hello, World!
+
+CONCLUSION
+----------
+The GCC compiler and IDE were installed and set up successfully. The first program compiled and ran, displaying Hello, World!. The program structure, the #include directive, main() and the compilation flow were understood.

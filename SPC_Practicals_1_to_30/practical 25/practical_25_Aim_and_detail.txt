@@ -1,0 +1,32 @@
+AIM
+---
+Use array concept to find transpose of a Matrix.
+
+CONCEPTS USED / DETAILS
+-----------------------
+Two-dimensional arrays, row-major input traversal and column-major output traversal (swapping loop indices i and j) to transform an r x c matrix into a c x r transpose matrix.
+
+SOURCE FILE
+-----------
+Practical_25.c
+
+HOW TO COMPILE AND RUN
+----------------------
+gcc Practical_25.c -o practical_25
+./practical_25
+
+SAMPLE INPUT / OUTPUT
+---------------------
+Input:
+2 3
+1 2 3
+4 5 6
+
+Output:
+1 4 
+2 5 
+3 6 
+
+CONCLUSION
+----------
+The transpose of a matrix was found using a two-dimensional array. The rows and the columns were interchanged by changing the order of the loops while printing the elements. It was observed that the transpose of an r x c matrix is a c x r matrix. The use of two-dimensional arrays and nested loops was understood.

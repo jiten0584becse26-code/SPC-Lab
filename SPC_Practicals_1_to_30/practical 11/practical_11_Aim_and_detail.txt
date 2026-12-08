@@ -1,0 +1,28 @@
+AIM
+---
+Create a program using while loop to print the sum of first n natural numbers.
+
+CONCEPTS USED / DETAILS
+-----------------------
+Entry-controlled loop (while), loop counter initialization and incrementation, accumulator variable using long long int to prevent integer overflow, and %lld format specifier.
+
+SOURCE FILE
+-----------
+Practical_11.c
+
+HOW TO COMPILE AND RUN
+----------------------
+gcc Practical_11.c -o practical_11
+./practical_11
+
+SAMPLE INPUT / OUTPUT
+---------------------
+Input:
+2
+
+Output:
+3
+
+CONCLUSION
+----------
+The program uses a while loop to find the sum of the first n natural numbers. The loop runs until the counter becomes greater than n, adding one number in every iteration. A long long variable was used to store the sum so that overflow is avoided. The working of the while loop was understood.
